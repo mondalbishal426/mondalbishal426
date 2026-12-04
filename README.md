@@ -41,13 +41,34 @@ My technical interests include application development, web technologies, and wo
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Statistics
 
-![Bishal's GitHub stats](https://github-readme-stats.vercel.app/api?username=mondalbishal426&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=mondalbishal426&show_icons=true&theme=github_dark&hide_border=true"
+    height="180"
+    alt="GitHub Stats"
+  />
+</p>
 
-![Bishal's GitHub streak](https://streak-stats.demolab.com/?user=mondalbishal426&theme=github-dark-blue&hide_border=true)
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mondalbishal426&layout=compact&theme=github_dark&hide_border=true"
+    height="180"
+    alt="Most Used Languages"
+  />
+</p>
 
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mondalbishal426&layout=compact&theme=github_dark&hide_border=true)
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=mondalbishal426&theme=github-dark-blue&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
+
+## 📈 Contribution Graph
+
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=mondalbishal426&theme=github-compact&hide_border=true)
 
 ---
 
